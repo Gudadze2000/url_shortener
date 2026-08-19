@@ -19,12 +19,8 @@ async def main():
 
         print(movie)
 
-        client.close()
+        await client.close()
     except Exception as e: 
         raise Exception(f"Unable to find the document due to the following error: {e}")
-
-
-
-
 
 asyncio.run(main())

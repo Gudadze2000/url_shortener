@@ -9,4 +9,5 @@ dependencies = [
     "fastapi[standard]>=0.141.1",
     "pymongo>=4.17.0",
     "requests>=2.34.2",
+    "uvicorn>=0.52.3",
 ]

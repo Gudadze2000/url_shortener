@@ -931,6 +931,7 @@ dependencies = [
     { name = "fastapi", extra = ["standard"] },
     { name = "pymongo" },
     { name = "requests" },
+    { name = "uvicorn" },
 ]
 
 [package.metadata]
@@ -939,6 +940,7 @@ requires-dist = [
     { name = "fastapi", extras = ["standard"], specifier = ">=0.141.1" },
     { name = "pymongo", specifier = ">=4.17.0" },
     { name = "requests", specifier = ">=2.34.2" },
+    { name = "uvicorn", specifier = ">=0.52.3" },
 ]
 
 [[package]]
